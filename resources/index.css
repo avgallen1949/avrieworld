@@ -237,6 +237,10 @@ img, video {
         background-color: #c80828;
     }
 
+    #tc-overlay {
+        background-color: #c3c3c3;
+    }
+
     #index-projects {
         padding-top: 10px;
         border-left: var(--line); 
